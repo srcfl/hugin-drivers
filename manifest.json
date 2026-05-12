@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "repository": "https://github.com/srcfl/hugin-drivers",
-  "commit": "066de99bda3942f237ff87f11e291a5424c0c59c",
-  "generated_at": "2026-05-04T16:50:18Z",
+  "commit": "61e6529a5550a0a42bc0d2e47f8272da7c6d1b21",
+  "generated_at": "2026-05-11T20:32:03Z",
   "drivers": [
     {
       "id": "ctek-chargestorm",
       "path": "drivers/ctek.lua",
       "filename": "ctek.lua",
       "version": "0.2.0",
-      "sha256": "58a39e1c3a1e0e36f4a62531db4d2f4162e1e96cc4a230a48264953eb0e24ddd",
+      "sha256": "5ecb904a355224de7764bdd6af2d3070e8a8def60e29df327d944d246bf28f84",
       "url": "https://raw.githubusercontent.com/srcfl/hugin-drivers/main/drivers/ctek.lua",
       "metadata": {
         "name": "CTEK Chargestorm (API v1)",
@@ -39,7 +39,7 @@
       "path": "drivers/ctek_v2.lua",
       "filename": "ctek_v2.lua",
       "version": "0.2.0",
-      "sha256": "d42a30c367faeb0b86cdab48376593767e75c4b65de17d1e3e8ea6013d109255",
+      "sha256": "b420cb9d870d66efc7c2130530bb68feb04520fad02fd5880f99d6a2add82f1e",
       "url": "https://raw.githubusercontent.com/srcfl/hugin-drivers/main/drivers/ctek_v2.lua",
       "metadata": {
         "name": "CTEK Chargestorm (API v2)",
@@ -69,7 +69,7 @@
       "path": "drivers/deye.lua",
       "filename": "deye.lua",
       "version": "1.0.0",
-      "sha256": "730bcc8b3b1f1385687c526236704684aefe472bfe5239acdd66a802ba528281",
+      "sha256": "038de78359a0408d8c0f832ec9edab62edc259bb6c629784a14a9ae6f88dc605",
       "url": "https://raw.githubusercontent.com/srcfl/hugin-drivers/main/drivers/deye.lua",
       "metadata": {
         "name": "Deye hybrid inverter",
@@ -101,7 +101,7 @@
       "path": "drivers/easee_cloud.lua",
       "filename": "easee_cloud.lua",
       "version": "1.0.0",
-      "sha256": "e1d9c6feb7c431bf8bfdb338776f134481c8c8e51569456bca257880c99ac7f4",
+      "sha256": "e3c3b2d550f147ac94d0529494aceed85979bf73560ff7353134bebe6922ef04",
       "url": "https://raw.githubusercontent.com/srcfl/hugin-drivers/main/drivers/easee_cloud.lua",
       "metadata": {
         "name": "Easee Cloud",
@@ -132,7 +132,7 @@
       "path": "drivers/ferroamp.lua",
       "filename": "ferroamp.lua",
       "version": "1.0.0",
-      "sha256": "1901290745589f9c10d7a4eaa96bdaabe39f9640fe77e5fdbdb1a70fd5bd8ece",
+      "sha256": "03aeb577d87665d1452959b56ab1391e37f339fc3066fecf57b4577f6d91d935",
       "url": "https://raw.githubusercontent.com/srcfl/hugin-drivers/main/drivers/ferroamp.lua",
       "metadata": {
         "name": "Ferroamp EnergyHub",
@@ -168,7 +168,7 @@
       "path": "drivers/ferroamp_modbus.lua",
       "filename": "ferroamp_modbus.lua",
       "version": "1.0.0",
-      "sha256": "7f3d439f8f939fc1f0e1ae849be052b28a7925fa3f87d92ac5db8aa4c2c548a8",
+      "sha256": "15da07b2f0421ebcb1af6d9db1be76a361dc550d48d94f115a9311e1b1644723",
       "url": "https://raw.githubusercontent.com/srcfl/hugin-drivers/main/drivers/ferroamp_modbus.lua",
       "metadata": {
         "name": "Ferroamp EnergyHub (Modbus)",
@@ -199,7 +199,7 @@
       "path": "drivers/fronius.lua",
       "filename": "fronius.lua",
       "version": "1.0.0",
-      "sha256": "44d53621e5e78c3a572bf1b0171b530434d962de46db65499d746cd2575bc4b1",
+      "sha256": "14c822da29bb4aaed33763185a0f361348e18e9d0f38fa74ef81955217d14d41",
       "url": "https://raw.githubusercontent.com/srcfl/hugin-drivers/main/drivers/fronius.lua",
       "metadata": {
         "name": "Fronius GEN24",
@@ -230,7 +230,7 @@
       "path": "drivers/fronius_smart_meter.lua",
       "filename": "fronius_smart_meter.lua",
       "version": "1.0.0",
-      "sha256": "cba363cf37a92fd571c1793e1658ea6794d060f5c727b4c39a19c9cf62796477",
+      "sha256": "99841de0bb45bee57d15dc7ab366da3a35f18b4a6e43e5d22f7044da2dcdf48b",
       "url": "https://raw.githubusercontent.com/srcfl/hugin-drivers/main/drivers/fronius_smart_meter.lua",
       "metadata": {
         "name": "Fronius Smart Meter",
@@ -257,11 +257,40 @@
       }
     },
     {
+      "id": "garo-glb",
+      "path": "drivers/garo_glb.lua",
+      "filename": "garo_glb.lua",
+      "version": "1.0.0",
+      "sha256": "ae42a8cb020fe9c4022a53c4776fa81980784bdaec9de70d0e5006de59b1f9a5",
+      "url": "https://raw.githubusercontent.com/srcfl/hugin-drivers/main/drivers/garo_glb.lua",
+      "metadata": {
+        "name": "GARO GLB",
+        "manufacturer": "GARO",
+        "protocols": [
+          "http"
+        ],
+        "capabilities": [
+          "ev"
+        ],
+        "description": "GARO GLB/GLB+ wallbox via local REST API. Read-only.",
+        "homepage": "https://www.garo.se",
+        "connection_defaults": {
+          "port": 8080
+        },
+        "verification_status": "beta",
+        "verification_notes": "Tested against live GLB+ unit via REST API.",
+        "tested_models": [
+          "GLB",
+          "GLB+"
+        ]
+      }
+    },
+    {
       "id": "goodwe",
       "path": "drivers/goodwe.lua",
       "filename": "goodwe.lua",
       "version": "1.0.0",
-      "sha256": "d55f9b71239fdbcd693f669c53cf416ee85853f0b27ca0d5e1e3216bf8c8af41",
+      "sha256": "d26d54d74457a25e76294ecd17cbac4ff9eb56abdafc7f0e911fcd30829f6c00",
       "url": "https://raw.githubusercontent.com/srcfl/hugin-drivers/main/drivers/goodwe.lua",
       "metadata": {
         "name": "GoodWe hybrid inverter",
@@ -289,11 +318,42 @@
       }
     },
     {
+      "id": "goodwe-et",
+      "path": "drivers/goodwe_et.lua",
+      "filename": "goodwe_et.lua",
+      "version": "1.0.0",
+      "sha256": "78055b9b411c9b2ce78b54668c587dd132f43704e052ed30273eb86030c6b526",
+      "url": "https://raw.githubusercontent.com/srcfl/hugin-drivers/main/drivers/goodwe_et.lua",
+      "metadata": {
+        "name": "GoodWe ET inverter",
+        "manufacturer": "GoodWe",
+        "protocols": [
+          "modbus"
+        ],
+        "capabilities": [
+          "meter",
+          "pv",
+          "battery"
+        ],
+        "description": "GoodWe GW*KN-ET series with HK3000 meter via Modbus TCP.",
+        "homepage": "https://en.goodwe.com",
+        "connection_defaults": {
+          "port": 502,
+          "unit_id": 247
+        },
+        "verification_status": "beta",
+        "verification_notes": "Verified against live GW8KN-ET with HK3000 meter. Register map differs from ET-Plus/EH.",
+        "tested_models": [
+          "GW8KN-ET"
+        ]
+      }
+    },
+    {
       "id": "growatt",
       "path": "drivers/growatt.lua",
       "filename": "growatt.lua",
       "version": "1.0.0",
-      "sha256": "f0e7387fa61e0ecabbcac916cd4ffefd854835467904f17e028808b935c1e8db",
+      "sha256": "9e31a23cd2c769083c42b4e675983bf2e478b40e65e6535690d6fa0830e4c211",
       "url": "https://raw.githubusercontent.com/srcfl/hugin-drivers/main/drivers/growatt.lua",
       "metadata": {
         "name": "Growatt hybrid inverter",
@@ -325,7 +385,7 @@
       "path": "drivers/huawei.lua",
       "filename": "huawei.lua",
       "version": "1.0.0",
-      "sha256": "ab97e8c0afc549e51588b7108612c85cd9c9ab17dc58e9c5d2cfe7bbe5c9b9f4",
+      "sha256": "4a02e924a37b520bb272c1f276cce1adfc231ff023e07770530c4682c67d513f",
       "url": "https://raw.githubusercontent.com/srcfl/hugin-drivers/main/drivers/huawei.lua",
       "metadata": {
         "name": "Huawei SUN2000 Hybrid Inverter",
@@ -357,7 +417,7 @@
       "path": "drivers/kostal.lua",
       "filename": "kostal.lua",
       "version": "1.0.0",
-      "sha256": "d2016c6cbb99103fd4991fd7b4442681090aa9b0c00d83c655ae6bbe793d1bbd",
+      "sha256": "844db185815b4949c54823877b64b7cf63b040f042d398f40adcb794a3101e7f",
       "url": "https://raw.githubusercontent.com/srcfl/hugin-drivers/main/drivers/kostal.lua",
       "metadata": {
         "name": "Kostal Plenticore",
@@ -389,7 +449,7 @@
       "path": "drivers/pixii.lua",
       "filename": "pixii.lua",
       "version": "1.0.0",
-      "sha256": "5ee87c4a49e6196bb929623ee524a311021b4ab047baef95916ae52b41baf70c",
+      "sha256": "0dfc36e46bc11d835f6cefbcd53f333902d512425a06266ad0360b961921fd40",
       "url": "https://raw.githubusercontent.com/srcfl/hugin-drivers/main/drivers/pixii.lua",
       "metadata": {
         "name": "Pixii PowerShaper",
@@ -419,7 +479,7 @@
       "path": "drivers/pixii_pv.lua",
       "filename": "pixii_pv.lua",
       "version": "0.2.0",
-      "sha256": "f4c88c6ca866d1b827284df58d8d27d18f47ccca5fed099bbf3f78e1f85b2ffd",
+      "sha256": "45b22d2a4e58fe3911757b2365f4290388fc0ea74759b5c1049715e2ff1d47a3",
       "url": "https://raw.githubusercontent.com/srcfl/hugin-drivers/main/drivers/pixii_pv.lua",
       "metadata": {
         "name": "Pixii PowerShaper (PV + meter)",
@@ -444,7 +504,7 @@
       "path": "drivers/sdm630.lua",
       "filename": "sdm630.lua",
       "version": "1.0.0",
-      "sha256": "10ab35c214eedf4c92cb2dc4733aca2ee4ffdc59617311cd7fa6b2f3a6da5dd1",
+      "sha256": "3c1a27a3f14f287caf98af521ea615ee69a6e5a2107c3307403fe229ecd5c8cd",
       "url": "https://raw.githubusercontent.com/srcfl/hugin-drivers/main/drivers/sdm630.lua",
       "metadata": {
         "name": "Eastron SDM630 meter",
@@ -474,7 +534,7 @@
       "path": "drivers/sma.lua",
       "filename": "sma.lua",
       "version": "1.0.0",
-      "sha256": "2e50ccf8924ccd8ee8eb7897cb57486a20d9365b347b07e20e842f125832ae90",
+      "sha256": "200d9036b7d3f725cb3e68a9716709bc10ea6b7db882a9fde46410e68871dfc1",
       "url": "https://raw.githubusercontent.com/srcfl/hugin-drivers/main/drivers/sma.lua",
       "metadata": {
         "name": "SMA hybrid inverter",
@@ -506,7 +566,7 @@
       "path": "drivers/sofar.lua",
       "filename": "sofar.lua",
       "version": "1.0.0",
-      "sha256": "8eff99ebb17e523e33bd1fab0df565587f93eb62d94191902bdfd10e7322861b",
+      "sha256": "c39c06dae4d71ac9a5c3b56c08e74ad5206564e7426433b41eb6767ba951c23a",
       "url": "https://raw.githubusercontent.com/srcfl/hugin-drivers/main/drivers/sofar.lua",
       "metadata": {
         "name": "Sofar hybrid inverter",
@@ -538,7 +598,7 @@
       "path": "drivers/solaredge.lua",
       "filename": "solaredge.lua",
       "version": "1.0.0",
-      "sha256": "0634d2d0889abdbd3715a535cb3940be443e239b97655fa266a79a521a944dd8",
+      "sha256": "e57f56d837ad5c2d4e6ef48c100a0a26b4a7541f93220e78c684e2f8a5e520b4",
       "url": "https://raw.githubusercontent.com/srcfl/hugin-drivers/main/drivers/solaredge.lua",
       "metadata": {
         "name": "SolarEdge inverter + meter",
@@ -569,7 +629,7 @@
       "path": "drivers/solaredge_legacy.lua",
       "filename": "solaredge_legacy.lua",
       "version": "0.1.0",
-      "sha256": "6cb8f3452ad942bfd11e311c958e878f139b0af131ca1b0ea50e60ba66efa945",
+      "sha256": "d27e94c987be35efd738ecabfce8c38fe678804b1361adce3fb50785b11dcaf4",
       "url": "https://raw.githubusercontent.com/srcfl/hugin-drivers/main/drivers/solaredge_legacy.lua",
       "metadata": {
         "name": "SolarEdge legacy (K-series with display)",
@@ -598,7 +658,7 @@
       "path": "drivers/solaredge_pv.lua",
       "filename": "solaredge_pv.lua",
       "version": "1.0.0",
-      "sha256": "2e1e6b2c8fa52cbf35825cbdf026d4ef0a3b5ba9070bda91f9f654f0e163785d",
+      "sha256": "0ecafd42d4f6fe6e65cda9e3989b1f60a8d48fad99621bb625a92acd8100a9cf",
       "url": "https://raw.githubusercontent.com/srcfl/hugin-drivers/main/drivers/solaredge_pv.lua",
       "metadata": {
         "name": "SolarEdge inverter (PV only)",
@@ -628,7 +688,7 @@
       "path": "drivers/solis.lua",
       "filename": "solis.lua",
       "version": "1.0.0",
-      "sha256": "6745d66ada06864594ceeae63af8b76642b0454a7eed64171c1ada16a733418d",
+      "sha256": "1ed2df973ebd80ced75465945b650d6367a9a710751e516e4f78c1f3c6ed6435",
       "url": "https://raw.githubusercontent.com/srcfl/hugin-drivers/main/drivers/solis.lua",
       "metadata": {
         "name": "Solis hybrid inverter",
@@ -661,7 +721,7 @@
       "path": "drivers/solis_string.lua",
       "filename": "solis_string.lua",
       "version": "1.0.0",
-      "sha256": "67c53ca5b4ccb32929f9d505e91d63136c9d6bebf9f6a655fb70129c8a1e17cc",
+      "sha256": "41c578311377b37029ea1045b68ae690cbf85c643b594568b4b81d1128112fb5",
       "url": "https://raw.githubusercontent.com/srcfl/hugin-drivers/main/drivers/solis_string.lua",
       "metadata": {
         "name": "Solis string inverter",
@@ -693,7 +753,7 @@
       "path": "drivers/sonnen.lua",
       "filename": "sonnen.lua",
       "version": "1.0.0",
-      "sha256": "91a180dee048050de9df8c948f449db8250202865b5a473acf35e6dd6774fe77",
+      "sha256": "6967d2d6dc462540c34aea3bbb684100f9a6be9f16acaff818824f51a7c2abd1",
       "url": "https://raw.githubusercontent.com/srcfl/hugin-drivers/main/drivers/sonnen.lua",
       "metadata": {
         "name": "sonnenBatterie (local API)",
@@ -722,7 +782,7 @@
       "path": "drivers/sungrow.lua",
       "filename": "sungrow.lua",
       "version": "1.0.0",
-      "sha256": "e8d76c419c45c83c1fc81dc927bfb3c5d89f9327ccfc0d4f91b3c45a7b8bf4f9",
+      "sha256": "44a0205cdba6a4e9bd07727ed0976c993824edc8bc82c5169361624c707a6032",
       "url": "https://raw.githubusercontent.com/srcfl/hugin-drivers/main/drivers/sungrow.lua",
       "metadata": {
         "name": "Sungrow SH Hybrid Inverter",
@@ -760,7 +820,7 @@
       "path": "drivers/tesla_vehicle.lua",
       "filename": "tesla_vehicle.lua",
       "version": "0.1.0",
-      "sha256": "a450961b9407b63de034f752d77639208167f6cf428416143a61b3981da09627",
+      "sha256": "97695b48eae1d25a80e885dd081875a43fa0855d7d7c12d480befe98d337c0dd",
       "url": "https://raw.githubusercontent.com/srcfl/hugin-drivers/main/drivers/tesla_vehicle.lua",
       "metadata": {
         "name": "Tesla Vehicle (BLE Proxy)",
@@ -785,7 +845,7 @@
       "path": "drivers/victron.lua",
       "filename": "victron.lua",
       "version": "1.0.0",
-      "sha256": "674f3744ecee4e17921488c048cda589e84645f72222ecaa69b46d2ccf3ee273",
+      "sha256": "770dd0c0dd7125fb2b33d01179b66b558a89734f513c2d3a3d107437dae6c061",
       "url": "https://raw.githubusercontent.com/srcfl/hugin-drivers/main/drivers/victron.lua",
       "metadata": {
         "name": "Victron Energy GX",
@@ -817,7 +877,7 @@
       "path": "drivers/zap.lua",
       "filename": "zap.lua",
       "version": "1.1.0",
-      "sha256": "8a6a0f2d090563c57a300123425d3aa38490fd1fb7aecc7884f11a45af871f5d",
+      "sha256": "5c0e13a390b8800b67433445258c2e11d4745a6dfad53f3fad827820f5a15c62",
       "url": "https://raw.githubusercontent.com/srcfl/hugin-drivers/main/drivers/zap.lua",
       "metadata": {
         "name": "Sourceful Zap",

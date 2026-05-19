@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "https://github.com/srcfl/hugin-drivers",
-  "commit": "f2daaea66bb0abf5ec16b0fdc630322a0e6fe228",
-  "generated_at": "2026-05-12T09:57:57Z",
+  "commit": "3125960a80b5237e3a5ac609963ddb1302367938",
+  "generated_at": "2026-05-19T13:29:19Z",
   "drivers": [
     {
       "id": "ctek-chargestorm",
@@ -101,7 +101,7 @@
       "path": "drivers/easee_cloud.lua",
       "filename": "easee_cloud.lua",
       "version": "1.0.0",
-      "sha256": "e1d9c6feb7c431bf8bfdb338776f134481c8c8e51569456bca257880c99ac7f4",
+      "sha256": "3de72ec2ddb58d676f455c4525bd2fe16f205834f368d4af0f848ea1ba4af63c",
       "url": "https://raw.githubusercontent.com/srcfl/hugin-drivers/main/drivers/easee_cloud.lua",
       "metadata": {
         "name": "Easee Cloud",
@@ -132,7 +132,7 @@
       "path": "drivers/ferroamp.lua",
       "filename": "ferroamp.lua",
       "version": "1.0.0",
-      "sha256": "1901290745589f9c10d7a4eaa96bdaabe39f9640fe77e5fdbdb1a70fd5bd8ece",
+      "sha256": "2b2a764d198b054e2e8fa4009617797639b8011afedad7e981a426e7a465ecdd",
       "url": "https://raw.githubusercontent.com/srcfl/hugin-drivers/main/drivers/ferroamp.lua",
       "metadata": {
         "name": "Ferroamp EnergyHub",
@@ -449,7 +449,7 @@
       "path": "drivers/pixii.lua",
       "filename": "pixii.lua",
       "version": "1.0.0",
-      "sha256": "5ee87c4a49e6196bb929623ee524a311021b4ab047baef95916ae52b41baf70c",
+      "sha256": "f566a9443b8e2ee1152ed5bd5c9997ff29a923c702e7b849adeeb07bc145e2ee",
       "url": "https://raw.githubusercontent.com/srcfl/hugin-drivers/main/drivers/pixii.lua",
       "metadata": {
         "name": "Pixii PowerShaper",
@@ -820,7 +820,7 @@
       "path": "drivers/tesla_vehicle.lua",
       "filename": "tesla_vehicle.lua",
       "version": "0.1.0",
-      "sha256": "a450961b9407b63de034f752d77639208167f6cf428416143a61b3981da09627",
+      "sha256": "c71e6a5c1a1785136f5bf09b50ba358132b8fb0b1734ea763c3d2dc6fba044f7",
       "url": "https://raw.githubusercontent.com/srcfl/hugin-drivers/main/drivers/tesla_vehicle.lua",
       "metadata": {
         "name": "Tesla Vehicle (BLE Proxy)",

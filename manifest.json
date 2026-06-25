@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "https://github.com/srcfl/hugin-drivers",
-  "commit": "f2daaea66bb0abf5ec16b0fdc630322a0e6fe228",
-  "generated_at": "2026-05-12T09:57:57Z",
+  "commit": "3125960a80b5237e3a5ac609963ddb1302367938",
+  "generated_at": "2026-06-25T19:01:04Z",
   "drivers": [
     {
       "id": "ctek-chargestorm",
@@ -441,6 +441,36 @@
         "tested_models": [
           "Plenticore Plus",
           "Piko IQ"
+        ]
+      }
+    },
+    {
+      "id": "nibe-local",
+      "path": "drivers/nibe_local.lua",
+      "filename": "nibe_local.lua",
+      "version": "1.0.0",
+      "sha256": "6e5219621005b994de461249b7db587ee01092d96eac982c5d18a3b3bf8bc3f6",
+      "url": "https://raw.githubusercontent.com/srcfl/hugin-drivers/main/drivers/nibe_local.lua",
+      "metadata": {
+        "name": "NIBE S-series (local REST API)",
+        "manufacturer": "NIBE",
+        "protocols": [
+          "http"
+        ],
+        "capabilities": [
+          "apicreds"
+        ],
+        "description": "Read-only NIBE S-series heat-pump telemetry over the on-prem Local REST API (HTTPS + Basic auth, self-signed cert pinned via tls_pin_sha256). Emits compressor/used power, lifetime energy meters, and the full ~980-point register map. Observe-only — no control.",
+        "homepage": "https://www.nibe.eu",
+        "connection_defaults": {
+          "port": 8443
+        },
+        "verification_status": "beta",
+        "tested_models": [
+          "NIBE S735"
+        ],
+        "config_secrets": [
+          "password"
         ]
       }
     },

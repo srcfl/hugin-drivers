@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "https://github.com/srcfl/hugin-drivers",
-  "commit": "3125960a80b5237e3a5ac609963ddb1302367938",
-  "generated_at": "2026-06-25T19:01:04Z",
+  "commit": "e7f43492007a58e55bb9530270d10ffe585b45b0",
+  "generated_at": "2026-06-26T10:27:49Z",
   "drivers": [
     {
       "id": "ctek-chargestorm",
@@ -449,7 +449,7 @@
       "path": "drivers/nibe_local.lua",
       "filename": "nibe_local.lua",
       "version": "1.0.0",
-      "sha256": "6e5219621005b994de461249b7db587ee01092d96eac982c5d18a3b3bf8bc3f6",
+      "sha256": "718363313c42f94eec3371e49086581fd738d7ce0c9d5f8fd9f338addad8293c",
       "url": "https://raw.githubusercontent.com/srcfl/hugin-drivers/main/drivers/nibe_local.lua",
       "metadata": {
         "name": "NIBE S-series (local REST API)",
